@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout orientation="portrait" scroll="vertical" onvolumedown="volume_down" onvolumeup="volume_up">
+	<row weight="1">
+		<label color="blue" weight="5" text="MyWhoosh Remote" />
+	</row>
+	<row color="" weight="1">
+	</row>
+	<row weight="4">
+		<button text="LEFT" color="#2E86DE" ontap="left" />
+		<button text="RIGHT" color="#2E86DE" ontap="right" />
+	</row>
+
+	<row color="" weight="3">
+		<button text="SHIFT UP" color="#27AE60" ontap="increase" />
+		<button text="SHIFT DOWN" color="#27AE60" ontap="decrease" />
+		<button text="UI TOGGLE" color="#F39C12" ontap="HUD" />
+		<button text="WINDOW MODE" color="#8E44AD" ontap="window_mode" />
+	</row>
+
+	<!-- MyWhoosh Emotes 1–7 -->
+	<row color="" weight="3">
+		<button text="Peace" color="#7F8C8D" ontap="emote1" />
+		<button text="Wave" color="#7F8C8D" ontap="emote2" />
+		<button text="Fist bump" color="#7F8C8D" ontap="emote3" />
+		<button text="Dab" color="#7F8C8D" ontap="emote4" />
+		<button text="Elbow flick" color="#7F8C8D" ontap="emote5" />
+		<button text="Toast" color="#7F8C8D" ontap="emote6" />
+		<button text="Thumbs up" color="#7F8C8D" ontap="emote7" />
+	</row>
+
+</layout>
