@@ -1,31 +1,48 @@
 <?xml version="1.0" encoding="utf-8"?>
-<layout orientation="portrait" scroll="vertical" onvolumedown="volume_down" onvolumeup="volume_up">
-	<row weight="1">
-		<label color="blue" weight="5" text="MyWhoosh Remote" />
-	</row>
-	<row color="" weight="1">
-	</row>
-	<row weight="4">
-		<button text="LEFT" color="#2E86DE" ontap="left" />
-		<button text="RIGHT" color="#2E86DE" ontap="right" />
-	</row>
+<layout orientation="portrait" scroll="none" onvolumedown="volume_down" onvolumeup="volume_up" keepawake="true">
+    <row weight="8">
+        <label color="black" weight="5" text="MYWHOOSH REMOTE" textcolor="yellow" textalign="center" />
+    </row>
+    <!-- Steering -->
+    <row weight="3">
+        <label text="Steering" textalign="center" color="#34495E" />
+    </row>
+    <row weight="22">
+        <button text="← TURN LEFT" color="#4A90E2" ontap="left" />
+        <button text="TURN RIGHT →" color="#4A90E2" ontap="right" />
+    </row>
 
-	<row color="" weight="3">
-		<button text="SHIFT UP" color="#27AE60" ontap="increase" />
-		<button text="SHIFT DOWN" color="#27AE60" ontap="decrease" />
-		<button text="UI TOGGLE" color="#F39C12" ontap="HUD" />
-		<button text="WINDOW MODE" color="#8E44AD" ontap="window_mode" />
-	</row>
+    <!-- Shifting -->
+    <row weight="3">
+        <label text="Shifting" textalign="center" color="#34495E" />
+    </row>
+    <row weight="22">
+        <button text="SHIFT UP ↑" color="#2ECC71" ontap="increase" />
+        <button text="↓ SHIFT DOWN" color="#2ECC71" ontap="decrease" />
+    </row>
 
-	<!-- MyWhoosh Emotes 1–7 -->
-	<row color="" weight="3">
-		<button text="Peace" color="#7F8C8D" ontap="emote1" />
-		<button text="Wave" color="#7F8C8D" ontap="emote2" />
-		<button text="Fist bump" color="#7F8C8D" ontap="emote3" />
-		<button text="Dab" color="#7F8C8D" ontap="emote4" />
-		<button text="Elbow flick" color="#7F8C8D" ontap="emote5" />
-		<button text="Toast" color="#7F8C8D" ontap="emote6" />
-		<button text="Thumbs up" color="#7F8C8D" ontap="emote7" />
-	</row>
+    <!-- Emotes -->
+    <row weight="3">
+        <label text="Emotes" textalign="center" color="#34495E" />
+    </row>
+    <row weight="12">
+        <button text="Peace" color="#95A5A6" ontap="emote1" />
+        <button text="Wave" color="#95A5A6" ontap="emote2" />
+        <button text="Fist bump" color="#95A5A6" ontap="emote3" />
+        <button text="Dab" color="#95A5A6" ontap="emote4" />
+    </row>
+    <row weight="12">
+        <button text="Elbow flick" color="#95A5A6" ontap="emote5" />
+        <button text="Toast" color="#95A5A6" ontap="emote6" />
+        <button text="Thumbs up" color="#95A5A6" ontap="emote7" />
+    </row>
 
+    <!-- Controls -->
+    <row weight="3">
+        <label text="Controls" textalign="center" color="#34495E" />
+    </row>
+    <row weight="5">
+        <button text="UI TOGGLE" color="#F5A623" ontap="HUD" />
+        <button text="WINDOW MODE" color="#9B59B6" ontap="window_mode" />
+    </row>
 </layout>
